@@ -6,6 +6,9 @@ JetBrains Mono for code.
 Part of LILYTHIUM, a set of places ported to whatever surface needs a face. This package is
 the colour-theme edition, so it can be found and installed from a marketplace.
 
+
+![In VS Code](https://raw.githubusercontent.com/IonShieldQuad/hermes-skins/main/shots/vscode.png)
+
 ## Install in VS Code
 
 Extensions → search **LILYTHIUM Mainframe Access** → Install → then pick it in

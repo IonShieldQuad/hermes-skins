@@ -17,3 +17,6 @@ First public build, ported from the mainframe-access design kit (contract v2).
 - `vscode/`: the palette packaged as a VS Code colour theme extension, so it can be found through
   Hermes' "Browse VS Code marketplace" importer. Packaged and conversion-tested; not published
   yet (needs a Marketplace publisher and token).
+- VS Code theme: `statusBar.noFolderBackground` and the debugging/prominent status items are themed
+  now. A single-file window otherwise shows VS Code's default purple status bar on top of the green
+  palette; that was the one visible defect in a real window.
