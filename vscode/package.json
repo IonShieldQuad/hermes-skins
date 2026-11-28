@@ -2,8 +2,8 @@
   "name": "lilythium-mainframe-access",
   "displayName": "LILYTHIUM Mainframe Access",
   "description": "Phosphor-green terminal theme. A machine login: black-green ground, #5CF79B accent, one hue, square edges. Imports into Hermes Desktop as a colour theme.",
-  "version": "1.2.0",
-  "publisher": "ionshieldquad",
+  "version": "1.2.1",
+  "publisher": "ion-shield-quad",
   "license": "MIT",
   "engines": {
     "vscode": "^1.60.0"

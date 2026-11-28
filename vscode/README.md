@@ -74,7 +74,7 @@ owns the publisher. Nothing in this repo stores one.
 
 ```bash
 # once, in the browser: create the publisher at https://marketplace.visualstudio.com/manage
-npx @vscode/vsce login ionshieldquad        # paste the token when asked
+npx @vscode/vsce login ion-shield-quad        # paste the token when asked
 npx @vscode/vsce publish --no-dependencies  # from vscode/, bumps nothing, ships package.json version
 ```
 
@@ -83,7 +83,7 @@ every later publish; the Marketplace rejects a version it has already seen.
 
 After the listing is live, Hermes users can reach it from **Settings → Appearance → Browse VS
 Code marketplace** by searching `lilythium` or the extension id
-`ionshieldquad.lilythium-mainframe-access`.
+`ion-shield-quad.lilythium-mainframe-access`.
 
 ## License
 

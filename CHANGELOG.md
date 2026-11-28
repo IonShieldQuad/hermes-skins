@@ -1,15 +1,10 @@
 # Changelog
 
-## 1.0.2
+## 1.2.1
 
-- Fix: the Send control was invisible in **both** states, and Stop still was. The skin's composer
-  reset — written to flatten every descendant surface inside `[data-slot="composer-dock"]` — also
-  stripped the one control the app paints as a filled plate (`bg-foreground text-background`), so
-  what was left was an arrow already in the ground colour on the ground, and later a stop square
-  (`bg-current`) with no fill at all. Primary controls are now repainted explicitly — pale plate,
-  ground ink, 2 px corners — and every `bg-current` fill inside the dock is restored, which also
-  brings back the dictation waveform. Measured: plate on ground 16:1, stop square on plate 16:1,
-  disabled plate `rgba(92,247,155,0.10)` with an accent hairline and label-ink arrow (8.3:1).
+- Package identity: the Marketplace publisher id is `ion-shield-quad`, not `ionshieldquad`, so the
+  extension id is `ion-shield-quad.lilythium-mainframe-access`. Repackaged with the corrected
+  publisher; no theme or setting changed.
 
 ## 1.2.0
 
@@ -20,6 +15,17 @@
   (`activityBar`, `primarySideBar`, `secondarySideBar`, `editorArea`, `panels`, `toolsPanel`),
   which measures 0 px live. The 2–12 px widget scale (`cornerRadius.small` … `xLarge`) is not
   customisable in 1.148, so inputs, menus and tab corners keep theirs.
+
+## 1.0.2
+
+- Fix: the Send control was invisible in **both** states, and Stop still was. The skin's composer
+  reset — written to flatten every descendant surface inside `[data-slot="composer-dock"]` — also
+  stripped the one control the app paints as a filled plate (`bg-foreground text-background`), so
+  what was left was an arrow already in the ground colour on the ground, and later a stop square
+  (`bg-current`) with no fill at all. Primary controls are now repainted explicitly — pale plate,
+  ground ink, 2 px corners — and every `bg-current` fill inside the dock is restored, which also
+  brings back the dictation waveform. Measured: plate on ground 16:1, stop square on plate 16:1,
+  disabled plate `rgba(92,247,155,0.10)` with an accent hairline and label-ink arrow (8.3:1).
 
 ## 1.0.1
 
