@@ -271,6 +271,38 @@ customCSS: |
   [data-slot="composer-dock"] {
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%) !important;
   }
+  /* PRIMARY CONTROL — Send and start-voice are the app's only filled controls:
+     `bg-foreground text-background`, a pale disc holding a glyph painted in the
+     ground colour. The reset above strips the fill and the shadow from every
+     descendant, so what survives is a ground-coloured glyph floating on the
+     ground: an enabled Send renders as nothing at all. Put the fill back and
+     square it to the place — the one control that must never be guessed at. */
+  [data-slot="composer-dock"] [class~="bg-foreground"][class~="text-background"] {
+    background: #D2FFDE !important;
+    color: #020704 !important;
+    -webkit-text-fill-color: #020704 !important;
+    border-radius: 2px !important;
+    box-shadow: none !important;
+  }
+  [data-slot="composer-dock"] [class~="bg-foreground"][class~="text-background"]:hover:not(:disabled) {
+    background: #BCF7CE !important;
+  }
+  [data-slot="composer-dock"] [class~="bg-foreground"][class~="text-background"]:disabled {
+    background: rgba(92,247,155,0.1) !important;
+    color: #93CFA4 !important;
+    -webkit-text-fill-color: #93CFA4 !important;
+    box-shadow: inset 0 0 0 1px rgba(92,247,155,0.42) !important;
+  }
+  /* `bg-current` is painted content, not surface. The Stop square, the dictation
+     waveform bars and the status grip are all spans filled with the control's
+     own ink; the reset flattened them too, so Stop read as an empty plate and
+     a recording as silence. Give them their fill back — the colour is already
+     on the element, as `color`. */
+  [data-slot="composer-dock"] span[class~="bg-current"],
+  [data-slot="composer-dock"] i[class~="bg-current"] {
+    background: currentColor !important;
+    border-radius: 3px !important;
+  }
   
   /* RAIL — a plate of its own with the hairline on the seam, not a gap. */
   /* The rail's bloom cannot escape its own clipping context: an outer

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.2
+
+- Fix: the Send control was invisible in **both** states, and Stop still was. The skin's composer
+  reset — written to flatten every descendant surface inside `[data-slot="composer-dock"]` — also
+  stripped the one control the app paints as a filled plate (`bg-foreground text-background`), so
+  what was left was an arrow already in the ground colour on the ground, and later a stop square
+  (`bg-current`) with no fill at all. Primary controls are now repainted explicitly — pale plate,
+  ground ink, 2 px corners — and every `bg-current` fill inside the dock is restored, which also
+  brings back the dictation waveform. Measured: plate on ground 16:1, stop square on plate 16:1,
+  disabled plate `rgba(92,247,155,0.10)` with an accent hairline and label-ink arrow (8.3:1).
+
 ## 1.2.0
 
 - Square corners, where VS Code allows them. 1.148 moved its panel radii onto a setting,
