@@ -91,6 +91,12 @@ accent, elevated surface, sidebar, error) and derives the rest.
 That import gives you colours, not plates: a VS Code colour theme has no hook for the CSS that
 builds the plates, the hot prompt, or the lit seam. For those, install the skin above.
 
+**Corners.** VS Code 1.148 keeps its panel radii in the `workbench.sizeCustomizations` setting,
+out of reach of a colour theme. The extension contributes defaults that zero the six panel
+tokens, so the activity bar, sidebars, editor and bottom panel meet square; the 2–12 px scale
+used by inputs, menus and tabs is not customisable, and circles stay circles. A
+`sizeCustomizations` entry of your own wins over the default.
+
 Publishing the extension needs a Marketplace publisher and a personal access token, so what is
 here is the source, packaged in one command (`npx @vscode/vsce package`), not a listing yet.
 Steps are in `vscode/README.md`.

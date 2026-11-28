@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0
+
+- Square corners, where VS Code allows them. 1.148 moved its panel radii onto a setting,
+  `workbench.sizeCustomizations`, and neither a colour theme nor a `cornerRadius.*` colour key
+  can reach it — the first attempt proved that by leaving every variable at its default. The
+  extension now contributes `configurationDefaults` for the six panel tokens
+  (`activityBar`, `primarySideBar`, `secondarySideBar`, `editorArea`, `panels`, `toolsPanel`),
+  which measures 0 px live. The 2–12 px widget scale (`cornerRadius.small` … `xLarge`) is not
+  customisable in 1.148, so inputs, menus and tab corners keep theirs.
+
 ## 1.0.1
 
 - Fix: with an empty composer the Send button vanished. The app paints that control as a

@@ -26,6 +26,25 @@ one lit glass plate per tool call, a hotter prompt and composer, and a lit sideb
 which a colour theme has no way to express. For the full treatment install the skin from the
 [hermes-skins repository](https://github.com/IonShieldQuad/hermes-skins).
 
+## Corners
+
+The theme squares what VS Code lets a package square. 1.148 moved its panel radii out of the
+colour palette and into the `workbench.sizeCustomizations` setting, so the extension contributes
+defaults for six tokens:
+
+```json
+"workbench.sizeCustomizations": {
+  "activityBar.cornerRadius": 0, "primarySideBar.cornerRadius": 0,
+  "secondarySideBar.cornerRadius": 0, "editorArea.cornerRadius": 0,
+  "panels.cornerRadius": 0, "toolsPanel.cornerRadius": 0
+}
+```
+
+Panel chrome then meets square. The `cornerRadius.xSmall … xLarge` scale (2, 4, 6, 8, 12 px),
+used by inputs, menus, list rows and tab corners, rejects customisation in 1.148 — the value is
+ignored, not clamped. To keep your own radii, write your own `workbench.sizeCustomizations`:
+user settings override an extension's contributed default.
+
 ## Palette
 
 | Role | Value |
