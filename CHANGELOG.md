@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1
+
+- Fix: with an empty composer the Send button vanished. The app paints that control as a
+  pale disc (`bg-foreground`) with a ground-coloured glyph, and dims it when disabled via
+  `bg-foreground/30` — so the disc sank into the ground and the arrow, already the colour of
+  the ground, had nothing to sit on (2.2:1 against its own disc). Disabled primary controls
+  now carry a 16% accent tint, an accent hairline and the arrow in label ink (8.3:1). The
+  enabled state is unchanged.
+
 ## 1.0.0
 
 First public build, ported from the mainframe-access design kit (contract v2).
